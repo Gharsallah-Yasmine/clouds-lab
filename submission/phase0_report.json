@@ -1,0 +1,24 @@
+{
+  "phase": "0",
+  "environment": {
+    "cloud_shell": true
+  },
+  "python": {
+    "version": "3.12.3",
+    "ok": true
+  },
+  "gcloud": {
+    "account": "yasmine.gharsallah.fr@gmail.com",
+    "project": "eurecomgpt-514200",
+    "error": null
+  },
+  "docker": {
+    "version": "Docker version 29.9.3, build 5457199",
+    "present": true
+  },
+  "git": {
+    "remote": "https://github.com/Gharsallah-Yasmine/clouds-lab.git",
+    "is_github": true,
+    "slug": "Gharsallah-Yasmine/clouds-lab"
+  }
+}
