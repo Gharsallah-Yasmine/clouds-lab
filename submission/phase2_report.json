@@ -1,0 +1,30 @@
+{
+  "phase": "2",
+  "environment": {
+    "colab": true
+  },
+  "attention": {
+    "naive_ms": 258.143,
+    "vectorized_ms": 1.048,
+    "speedup": 246.32
+  },
+  "threads": {
+    "1": 3482.973,
+    "2": 2201.988,
+    "4": 2670.58,
+    "8": 2705.952
+  },
+  "devices": {
+    "cpu_ms": 439353.2,
+    "gpu_ms": 13106.6
+  },
+  "training": {
+    "steps": 2000,
+    "final_loss": 1.472,
+    "param_count": 4935680
+  },
+  "sample": "\nShall weath arre ress?\nThis betry, no more fault, us 'twas; take your faults.\n\nHORTENSIO:\nMeck, away't, it mad engerough him'd for his man,\nOf like them breath's trust him love your oher groos,\nFor he",
+  "model": {
+    "gcs_url": "https://storage.googleapis.com/eurecomgpt-514200-eurecomgpt/model.safetensors"
+  }
+}
