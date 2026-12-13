@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-ltmpjd2yxq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-514200-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-e4d2d4",
+    "chat_replies": 3,
+    "instance": "1a317fdf",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be then wick the fearful your father?\n\nMARIANA:\nThere better and done who itsel",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "b57821f8",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
